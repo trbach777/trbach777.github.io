@@ -1335,9 +1335,9 @@
           "value": "Từ 50.000đ / chi tiết nhỏ (Tính chuẩn theo gram & giờ in)"
         }
       ],
-      "architectureDiagram": "[File 3D (.STL / .STEP) hoặc Bản vẽ kích thước] ──► [Cắt lớp tối ưu chịu lực] ──► [In 3D + Gỡ support] ──► [Giao hàng tận nơi]",
+      "architectureDiagram": "[File 3D (.STL / .STEP) hoặc Bản vẽ kích thước] ──► [Cắt lớp tối ưu chịu lực] ──► [In 3D + Xử lý hoàn thiện] ──► [Giao hàng tận nơi]",
       "codeSnippetTitle": "Quy cách gửi file báo giá in 3D qua Zalo / Ghi chú đơn",
-      "codeSnippet": "1. Gửi file .STL / .STEP (hoặc ảnh kích thước dài x rộng x cao mm)\n2. Chọn vật liệu (PLA+ đẹp/cứng, PETG chịu lực/nhiệt, TPU dẻo)\n3. Chọn độ đặc Infill (20% vỏ hộp thường · 60-100% chi tiết chịu tải) & số lượng cần in",
+      "codeSnippet": "1. Gửi file .STL / .STEP (hoặc ảnh kích thước dài x rộng x cao mm)\n2. Chọn vật liệu (PLA+ đẹp/cứng, PETG chịu lực/nhiệt, TPU dẻo)\n3. Chọn kết cấu in (Tiêu chuẩn cho vỏ hộp/mô hình · Chịu tải cho chi tiết cơ khí) & số lượng cần in",
       "visualType": "io-encoder",
       "imageUrl": "./images/tbx-in3d-mau-in.jpg",
       "shopee": {
