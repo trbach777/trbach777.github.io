@@ -1434,6 +1434,34 @@
       "minStockAlert": 3,
       "unit": "Cái",
       "showTechnicalGuide": false,
+      "variantGroupLabel": {
+        "vi": "Chuẩn cổng USB",
+        "en": "USB Port"
+      },
+      "variants": [
+        {
+          "id": "type-c",
+          "code": "ESP32-DEV38-TYPEC",
+          "label": {
+            "vi": "Đầu Type-C",
+            "en": "USB Type-C"
+          },
+          "price": 120000,
+          "costPrice": 0,
+          "stock": 3
+        },
+        {
+          "id": "micro-usb",
+          "code": "ESP32-DEV38-MICRO",
+          "label": {
+            "vi": "Đầu Micro USB",
+            "en": "Micro-USB"
+          },
+          "price": 120000,
+          "costPrice": 0,
+          "stock": 3
+        }
+      ],
       "name": {
         "vi": "ESP32 DevKit 38 chân USB-C / Micro USB",
         "en": "ESP32 DevKit 38-pin USB-C / Micro USB"
@@ -1884,6 +1912,34 @@
       "minStockAlert": 3,
       "unit": "Cái",
       "showTechnicalGuide": false,
+      "variantGroupLabel": {
+        "vi": "Chuẩn cổng USB",
+        "en": "USB Port"
+      },
+      "variants": [
+        {
+          "id": "micro-usb",
+          "code": "KIT-STM32F103-MICRO",
+          "label": {
+            "vi": "Đầu Micro USB",
+            "en": "Micro-USB"
+          },
+          "price": 60000,
+          "costPrice": 0,
+          "stock": 0
+        },
+        {
+          "id": "type-c",
+          "code": "KIT-STM32F103-TYPEC",
+          "label": {
+            "vi": "Đầu Type-C",
+            "en": "USB Type-C"
+          },
+          "price": 60000,
+          "costPrice": 0,
+          "stock": 0
+        }
+      ],
       "name": {
         "vi": "Kit Mini STM32 ARM STM32F103C8T6",
         "en": "STM32F103C8T6 Mini ARM development kit"
@@ -1938,6 +1994,45 @@
       "minStockAlert": 3,
       "unit": "Cái",
       "showTechnicalGuide": false,
+      "variantGroupLabel": {
+        "vi": "Điện áp đầu ra",
+        "en": "Output Voltage"
+      },
+      "variants": [
+        {
+          "id": "out-3v3",
+          "code": "LM2596-3A-3V3",
+          "label": {
+            "vi": "Đầu ra 3.3V",
+            "en": "3.3V Output"
+          },
+          "price": 29050,
+          "costPrice": 0,
+          "stock": 0
+        },
+        {
+          "id": "out-5v",
+          "code": "LM2596-3A-5V",
+          "label": {
+            "vi": "Đầu ra 5V",
+            "en": "5V Output"
+          },
+          "price": 29050,
+          "costPrice": 0,
+          "stock": 0
+        },
+        {
+          "id": "out-12v",
+          "code": "LM2596-3A-12V",
+          "label": {
+            "vi": "Đầu ra 12V",
+            "en": "12V Output"
+          },
+          "price": 29050,
+          "costPrice": 0,
+          "stock": 0
+        }
+      ],
       "name": {
         "vi": "Module hạ áp LM2596 3 A, đầu ra cố định 3,3 V / 5 V / 12 V",
         "en": "LM2596 3 A buck module, fixed 3.3 V / 5 V / 12 V"
