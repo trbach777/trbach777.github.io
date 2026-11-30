@@ -1332,7 +1332,7 @@
             "vi": "Đơn giá tham khảo",
             "en": "Reference Price"
           },
-          "value": "Từ 50.000đ / chi tiết nhỏ (Tính chuẩn theo gram & giờ in)"
+          "value": "Nhận đơn tối thiểu từ 25.000đ (Tính tự động theo khối lượng & vật liệu)"
         }
       ],
       "architectureDiagram": "[File 3D (.STL / .STEP) hoặc Bản vẽ kích thước] ──► [Cắt lớp tối ưu chịu lực] ──► [In 3D + Xử lý hoàn thiện] ──► [Giao hàng tận nơi]",
