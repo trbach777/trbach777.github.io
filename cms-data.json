@@ -155,7 +155,6 @@
     "paymentCheckUrl": "https://script.google.com/macros/s/AKfycbwvLtYkTYuDmQEfvb-OpqganV1v9N6OCdduxEqA8LesWfG9CtRSpwKUcIo3R0T5jMYL/exec",
     "orderWebhookUrl": "https://script.google.com/macros/s/AKfycbxlfBa0eDSAt1Vu4a91EcGffsxHP0TaB0ESG6hCGQgRIBUsYIr6Uq-y9bcDn5_0fdA/exec",
     "telegramChatId": "8516660009",
-    "telegramLastUpdateId": 837864788,
     "telegramAutoSync": true,
     "buyerEmailEnabled": true,
     "buyerEmailSenderName": "TeeBi & Robot — TBX Electrics",
@@ -270,7 +269,7 @@
         "en": "Turnkey Flashed Board + User Manual"
       },
       "price": 1800000,
-      "costPrice": 800000,
+      "costPrice": 0,
       "stock": 3,
       "minStockAlert": 2,
       "unit": "Mạch",
@@ -387,7 +386,7 @@
         "en": "Pre-Flashed Driver + Protocol Sheet"
       },
       "price": 450000,
-      "costPrice": 180000,
+      "costPrice": 0,
       "stock": 15,
       "minStockAlert": 4,
       "unit": "Mạch",
@@ -489,7 +488,7 @@
         "en": "Pre-Flashed Module + Packet Guide"
       },
       "price": 390000,
-      "costPrice": 130000,
+      "costPrice": 0,
       "stock": 7,
       "minStockAlert": 3,
       "unit": "Bộ",
@@ -582,7 +581,7 @@
         "en": "Handheld + Receiver + Keymap Guide"
       },
       "price": 620000,
-      "costPrice": 360000,
+      "costPrice": 0,
       "stock": 10,
       "minStockAlert": 3,
       "unit": "Bộ",
@@ -672,7 +671,7 @@
         "en": "Pre-Flashed I/O Board + Register Map"
       },
       "price": 420000,
-      "costPrice": 240000,
+      "costPrice": 0,
       "stock": 9,
       "minStockAlert": 3,
       "unit": "Mạch",
@@ -762,7 +761,7 @@
         "en": "Set of 4 Wheels (2L + 2R) + Hubs"
       },
       "price": 2850000,
-      "costPrice": 2150000,
+      "costPrice": 0,
       "stock": 6,
       "minStockAlert": 2,
       "unit": "Bộ 4 bánh",
@@ -851,7 +850,7 @@
         "en": "Motor + A/B Encoder Harness"
       },
       "price": 780000,
-      "costPrice": 540000,
+      "costPrice": 0,
       "stock": 14,
       "minStockAlert": 4,
       "unit": "Chiếc",
@@ -931,7 +930,7 @@
         "en": "Boxed Sensor + 2m Cable"
       },
       "price": 650000,
-      "costPrice": 430000,
+      "costPrice": 0,
       "stock": 9,
       "minStockAlert": 3,
       "unit": "Chiếc",
@@ -1011,7 +1010,7 @@
         "en": "Full Chassis + Controller + Test Docs"
       },
       "price": 22700000,
-      "costPrice": 15000000,
+      "costPrice": 0,
       "stock": 1,
       "minStockAlert": 1,
       "unit": "Bộ",
@@ -1106,7 +1105,7 @@
         "en": "Driver + Motor + Stand + Plotter Tool"
       },
       "price": 1900000,
-      "costPrice": 1120000,
+      "costPrice": 0,
       "stock": 5,
       "minStockAlert": 2,
       "unit": "Bộ",
@@ -1188,7 +1187,7 @@
         "en": "Conveyor + Sensors + Diverter + Controller"
       },
       "price": 5000000,
-      "costPrice": 2500000,
+      "costPrice": 0,
       "stock": 3,
       "minStockAlert": 1,
       "unit": "Bộ",
@@ -2265,40 +2264,35 @@
       "name": "PLA",
       "pricePerGram": 800,
       "baseFee": 0,
-      "note": "Đẹp, cứng, vỏ hộp & mô hình",
-      "costPricePerGram": 250
+      "note": "Đẹp, cứng, vỏ hộp & mô hình"
     },
     {
       "id": "petg",
       "name": "PETG",
       "pricePerGram": 400,
       "baseFee": 0,
-      "note": "Chịu lực & chịu nhiệt tốt",
-      "costPricePerGram": 200
+      "note": "Chịu lực & chịu nhiệt tốt"
     },
     {
       "id": "abs",
       "name": "ABS",
       "pricePerGram": 1300,
       "baseFee": 0,
-      "note": "Cơ khí chịu nhiệt cao",
-      "costPricePerGram": 300
+      "note": "Cơ khí chịu nhiệt cao"
     },
     {
       "id": "tpu",
       "name": "TPU",
       "pricePerGram": 1600,
       "baseFee": 0,
-      "note": "Đàn hồi, giảm chấn",
-      "costPricePerGram": 450
+      "note": "Đàn hồi, giảm chấn"
     },
     {
       "id": "carbon-cf",
       "name": "Cacbon CF",
       "pricePerGram": 30000,
       "baseFee": 0,
-      "note": "Sợi carbon kỹ thuật siêu cứng",
-      "costPricePerGram": 1500
+      "note": "Sợi carbon kỹ thuật siêu cứng"
     }
   ],
   "print3dSetup": {
@@ -2311,7 +2305,6 @@
     "supportEnabled": true,
     "maxBuildX": 800,
     "maxBuildY": 800,
-    "maxBuildZ": 800,
-    "defaultShopCommissionPercent": 25
+    "maxBuildZ": 800
   }
 }
