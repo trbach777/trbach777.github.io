@@ -61,20 +61,20 @@
       "en": "Motors & Accessories"
     },
     "tabProjectLabel": {
-      "vi": "Sản phẩm Đồ án & NCKH",
-      "en": "Project & Research Kits"
+      "vi": "Sản phẩm Đồ án · NCKH · STKH",
+      "en": "Project, Research & STEM Kits"
     },
     "servicesEyebrow": {
-      "vi": "Hỗ trợ Đồ án Kỹ thuật · Nghiên cứu Khoa học (NCKH)",
-      "en": "Engineering Projects & Academic Research Support"
+      "vi": "Đồ án Kỹ thuật · Nghiên cứu Khoa học (NCKH) · Sáng tạo KHKT (STKH)",
+      "en": "Engineering Projects · Scientific Research (R&D) · STEM Innovation"
     },
     "servicesTitle": {
-      "vi": "Nhận Hỗ trợ Đồ án Môn học, Đồ án Tốt nghiệp & Đề tài NCKH",
-      "en": "Custom Hardware, Prototypes & Lab Systems for Engineering Projects & Research"
+      "vi": "Dự án Đội nhóm Đã Thực hiện & Dịch vụ Hỗ trợ Đồ án · NCKH · STKH",
+      "en": "Completed Team Projects & Support for Thesis, R&D and STEM Competitions"
     },
     "servicesSubtitle": {
-      "vi": "Đồng hành cùng sinh viên, học viên cao học và nhóm nghiên cứu: từ thiết kế mạch, lắp mô hình thực tế, đo đạc thực nghiệm lấy số liệu biểu đồ đến bàn giao trọn bộ kèm tài liệu nguyên lý phục vụ bảo vệ.",
-      "en": "Supporting students and R&D teams from schematic & prototype assembly to experimental data logging and technical defense documentation."
+      "vi": "Trình bày các mô hình thực tế do đội ngũ TBX & các nhóm sinh viên/nghiên cứu trực tiếp triển khai, đồng thời nhận đồng hành từ thiết kế mạch, in 3D, đo đạc số liệu đến hoàn thiện bảo vệ.",
+      "en": "Explore real-world systems delivered by TBX Electrics & student R&D teams, plus end-to-end hardware, 3D printing, telemetry, and defense support."
     },
     "buyingStepsTitle": {
       "vi": "Quy trình Đặt hàng — Kiểm tra — Bảo hành tại Shop",
@@ -247,7 +247,19 @@
         "vi": "Đo kiểm trên bàn lab: Oscilloscope soi PWM/nhiễu nguồn, Logic Analyzer bắt gói UART/CAN",
         "en": "Lab Equipment: Oscilloscope (PWM/ripple), Logic Analyzer (CAN/UART decode)"
       }
-    ]
+    ],
+    "teamProjectsEyebrow": {
+      "vi": "Hồ sơ Năng lực Thực tế (Portfolio Đội nhóm)",
+      "en": "Proven Engineering Portfolio"
+    },
+    "teamProjectsTitle": {
+      "vi": "Các Dự án Đội nhóm Đã Thực hiện & Vận hành Thực tế",
+      "en": "Featured Completed Team Projects"
+    },
+    "teamProjectsSubtitle": {
+      "vi": "Tổng hợp các đề tài Đồ án tốt nghiệp, NCKH, Dự án Sáng tạo KHKT (STKH) và Robot thi đấu đã lắp ráp, đo kiểm hoàn chỉnh.",
+      "en": "Selected graduation theses, R&D testbeds, STEM innovation prototypes, and competition robots built and commissioned."
+    }
   },
   "products": [
     {
@@ -2306,5 +2318,192 @@
     "maxBuildX": 800,
     "maxBuildY": 800,
     "maxBuildZ": 800
-  }
+  },
+  "teamProjects": [
+    {
+      "id": "prj-robocon-h743",
+      "code": "PRJ-ROBOCON-H743",
+      "category": "robocon",
+      "categoryBadge": {
+        "vi": "Robot & Thi đấu",
+        "en": "Competition Robot"
+      },
+      "year": "2025 – 2026",
+      "teamOrClient": {
+        "vi": "Đội phát triển TBX Electrics & Nhóm Robot Sinh viên",
+        "en": "TBX Electrics & University Robotics Team"
+      },
+      "achievementBadge": {
+        "vi": "Vận hành thực tế sân thi đấu 7 trục",
+        "en": "Field-Proven 7-Axis Platform"
+      },
+      "title": {
+        "vi": "Hệ thống Điều khiển Trung tâm Robot Đa hướng 4 Bánh Mecanum & Cơ cấu Chấp hành (STM32H743)",
+        "en": "4WD Mecanum Autonomous Robot Controller & Multi-Axis Actuators (STM32H743)"
+      },
+      "summary": {
+        "vi": "Thiết kế bo chủ STM32H743 @ 480MHz chạy FreeRTOS kết nối mạng FDCAN/UART điều khiển đồng thời 4 động cơ di chuyển Mecanum, kết hợp cảm biến Laser định vị và IMU 9 trục giữ góc thân xe ổn định khi chạy tốc độ cao.",
+        "en": "Built an STM32H743 @ 480MHz FreeRTOS master board driving 4 Mecanum wheels and actuator axes over FDCAN/UART with Laser ranging and 9-axis IMU heading stabilization."
+      },
+      "highlights": {
+        "vi": [
+          "Tích hợp thuật toán Fuzzy PID thích nghi theo tải giúp robot bám quỹ đạo mượt khi mang/nhả vật nặng",
+          "Điều khiển không dây qua tay cầm BLE/PS2 kèm Watchdog ngắt an toàn trong 150ms nếu mất kết nối",
+          "Thiết kế khung gá cảm biến, hộp bảo vệ mạch in 3D bằng PETG/Cacbon CF chịu va đập trên sân đấu"
+        ],
+        "en": [
+          "Load-adaptive Fuzzy PID loop keeps trajectory accurate under changing payload",
+          "Wireless BLE/PS2 override with 150ms Watchdog failsafe stop",
+          "Custom PETG/Carbon CF 3D-printed sensor mounts and ruggedized PCB enclosures"
+        ]
+      },
+      "techStack": [
+        "STM32H743",
+        "FreeRTOS",
+        "FDCAN",
+        "Fuzzy PID",
+        "Mecanum 4WD",
+        "Laser + IMU"
+      ],
+      "visualType": "h743-robot"
+    },
+    {
+      "id": "nckh-fuzzy-pid-testbed",
+      "code": "NCKH-FUZZY-PID",
+      "category": "nckh",
+      "categoryBadge": {
+        "vi": "Đề tài NCKH",
+        "en": "Scientific Research"
+      },
+      "year": "2025",
+      "teamOrClient": {
+        "vi": "Nhóm NCKH Điều khiển Tự động & Kỹ thuật TBX",
+        "en": "Automation Research Group & TBX Engineering"
+      },
+      "achievementBadge": {
+        "vi": "Xuất dữ liệu CSV thực nghiệm tốc độ cao",
+        "en": "Real-Time CSV Telemetry Benchmark"
+      },
+      "title": {
+        "vi": "Bàn Thực nghiệm Điều khiển Thích nghi Fuzzy PID Động cơ DC Servo dưới Tải trọng Biến thiên",
+        "en": "Adaptive Fuzzy PID DC Servo Experimental Testbed under Variable Load Torques"
+      },
+      "summary": {
+        "vi": "Xây dựng hệ thống bàn thí nghiệm chuẩn công nghiệp dùng driver PIDSM v2.2 và phanh từ giả lập tải biến thiên để đo đạc, ghi nhận sai số xác lập, thời gian quá độ và độ vọt lố phục vụ báo cáo NCKH & bài báo.",
+        "en": "Engineered a repeatable experimental testbench with PIDSM v2.2 servo drivers and dynamic braking loads to capture step response, settling time, and overshoot telemetry for research papers."
+      },
+      "highlights": {
+        "vi": [
+          "Đo đọc xung Encoder x4 độ phân giải cao cách ly chống nhiễu cầu H 24V hoàn toàn",
+          "Truyền dữ liệu thời gian thực tần số lấy mẫu 200Hz qua UART/USB xuất thẳng file CSV vẽ đồ thị MATLAB/Python",
+          "So sánh trực quan đáp ứng giữa PID kinh điển và Fuzzy PID trên cùng điều kiện tải thực tế"
+        ],
+        "en": [
+          "High-resolution x4 quadrature encoder capture isolated from 24V H-bridge switching noise",
+          "200Hz live serial telemetry exporter producing clean CSV curves for MATLAB/Python",
+          "Side-by-side experimental benchmarking of classical PID vs adaptive Fuzzy PID"
+        ]
+      },
+      "techStack": [
+        "PIDSM v2.2",
+        "Fuzzy PID",
+        "Encoder x4",
+        "Telemetry 200Hz",
+        "MATLAB / CSV"
+      ],
+      "visualType": "servo-pid"
+    },
+    {
+      "id": "stkh-smart-sort-line",
+      "code": "STKH-SMART-SORT",
+      "category": "stkh",
+      "categoryBadge": {
+        "vi": "Dự án STKH",
+        "en": "STEM Innovation"
+      },
+      "year": "2025 – 2026",
+      "teamOrClient": {
+        "vi": "Nhóm Dự thi Sáng tạo KHKT (STKH) & Xưởng TBX",
+        "en": "STEM Innovation Competition Team & TBX Lab"
+      },
+      "achievementBadge": {
+        "vi": "Kết hợp Cơ điện tử + In 3D + IoT Giám sát",
+        "en": "Mechatronics + 3D Print + IoT Monitor"
+      },
+      "title": {
+        "vi": "Mô hình Dây chuyền Phân loại & Đếm Sản phẩm Tự động Kết hợp Cơ cấu Gạt In 3D Chịu lực",
+        "en": "Automated Product Sorting & Counting Conveyor with 3D-Printed Actuator Mechanisms"
+      },
+      "summary": {
+        "vi": "Phát triển mô hình phục vụ cuộc thi Sáng tạo Khoa học Kỹ thuật: băng tải điều tốc ổn định, nhận diện màu/chiều cao qua cảm biến quang 24V cách ly, gạt phân loại bằng servo/xi-lanh điện và đồng bộ sản lượng lên giao diện trực quan.",
+        "en": "Delivered a competition-grade smart sorting conveyor featuring speed-regulated drive, 24V opto-isolated optical/height sensors, custom 3D-printed diverters, and live counter telemetry."
+      },
+      "highlights": {
+        "vi": [
+          "Toàn bộ gá cảm biến, cánh tay gạt và hộp tủ điều khiển thiết kế CAD & in 3D chính xác dung sai lắp ghép",
+          "Mạch INPUT-F4-IO cách ly quang bảo vệ vi điều khiển tuyệt đối trước cảm biến công nghiệp 24V",
+          "Bố trí dây điện gọn gàng trong máng kỹ thuật, dễ tháo lắp vận chuyển đi trưng bày hội đồng thi"
+        ],
+        "en": [
+          "CAD-engineered and 3D-printed sensor brackets, diverter arms, and control enclosure",
+          "Opto-isolated 24V industrial sensor stage via INPUT-F4-IO",
+          "Clean, modular cabinet wiring built for easy transport and live jury demonstrations"
+        ]
+      },
+      "techStack": [
+        "STM32 / ESP32",
+        "INPUT-F4-IO",
+        "Cảm biến Quang 24V",
+        "CAD & In 3D PETG",
+        "Web Dashboard"
+      ],
+      "visualType": "io-encoder"
+    },
+    {
+      "id": "da-agv-bldc-cart",
+      "code": "DA-AGV-BLDC",
+      "category": "do-an",
+      "categoryBadge": {
+        "vi": "Đồ án Tốt nghiệp",
+        "en": "Graduation Thesis"
+      },
+      "year": "2024 – 2025",
+      "teamOrClient": {
+        "vi": "Nhóm Đồ án Tốt nghiệp Cơ điện tử & Kỹ thuật TBX",
+        "en": "Mechatronics Thesis Group & TBX Engineering"
+      },
+      "achievementBadge": {
+        "vi": "Hoàn thiện trọn bộ khung xe + tủ điều khiển",
+        "en": "Full AGV Chassis & Control Cabinet"
+      },
+      "title": {
+        "vi": "Xe Tự hành Vận chuyển Hàng trong Xưởng (Mini AGV) Dùng Driver BLDC Hall & Điều khiển Không dây An toàn",
+        "en": "Workshop Autonomous Guided Vehicle (Mini AGV) with Hall BLDC Drivers & Safety Fail-Safe"
+      },
+      "summary": {
+        "vi": "Hoàn thiện phần khung cơ khí tải trọng 30kg, hai cụm bánh chủ động không chổi than dùng Driver PID_BLDC Hall giữ tốc độ không đổi khi lên dốc/tải nặng, hỗ trợ chạy tự động dò vạch và chuyển chế độ điều khiển tay cầm từ xa.",
+        "en": "Built a 30kg-payload Mini AGV using dual PID_BLDC Hall motor drivers for constant velocity on ramps, featuring dual manual/autonomous line-following operation and E-stop safety interlock."
+      },
+      "highlights": {
+        "vi": [
+          "Driver 3 pha MOSFET công suất tích hợp khởi động mềm tránh sụt áp nguồn ắc quy khi đề-pa có tải",
+          "Phân chia tầng động lực 24V và tầng tín hiệu riêng biệt giúp xe chạy liên tục không reset vi điều khiển",
+          "Bàn giao đầy đủ sơ đồ nguyên lý, bản vẽ đấu dây từng chân và tài liệu hướng dẫn bảo vệ trước hội đồng"
+        ],
+        "en": [
+          "High-power 3-phase BLDC drivers with soft-start preventing 24V battery sag under load",
+          "Isolated power vs logic rails for zero brownout resets during continuous operation",
+          "Delivered full schematics, pinout diagrams, and thesis defense walkthrough docs"
+        ]
+      },
+      "techStack": [
+        "PID_BLDC",
+        "BLDC Hall 3-Pha",
+        "GamepadBLE",
+        "Dò line / LiDAR",
+        "Bảo vệ 24V"
+      ],
+      "visualType": "bldc-driver"
+    }
+  ]
 }
