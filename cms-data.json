@@ -76,6 +76,18 @@
       "vi": "Trình bày các mô hình thực tế do đội ngũ TBX & các nhóm sinh viên/nghiên cứu trực tiếp triển khai, đồng thời nhận đồng hành từ thiết kế mạch, in 3D, đo đạc số liệu đến hoàn thiện bảo vệ.",
       "en": "Explore real-world systems delivered by TBX Electrics & student R&D teams, plus end-to-end hardware, 3D printing, telemetry, and defense support."
     },
+    "teamProjectsEyebrow": {
+      "vi": "Hồ sơ Năng lực Thực tế (Portfolio Đội nhóm)",
+      "en": "Proven Engineering Portfolio"
+    },
+    "teamProjectsTitle": {
+      "vi": "Các Dự án Đội nhóm Đã Thực hiện & Vận hành Thực tế",
+      "en": "Featured Completed Team Projects"
+    },
+    "teamProjectsSubtitle": {
+      "vi": "Tổng hợp các đề tài Đồ án tốt nghiệp, NCKH, Dự án Sáng tạo KHKT (STKH) và Robot thi đấu đã lắp ráp, đo kiểm hoàn chỉnh.",
+      "en": "Selected graduation theses, R&D testbeds, STEM innovation prototypes, and competition robots built and commissioned."
+    },
     "buyingStepsTitle": {
       "vi": "Quy trình Đặt hàng — Kiểm tra — Bảo hành tại Shop",
       "en": "Store Buying, Testing & Warranty Process"
@@ -154,6 +166,7 @@
     "bankTransferPrefix": "SEVQR",
     "paymentCheckUrl": "https://script.google.com/macros/s/AKfycbwvLtYkTYuDmQEfvb-OpqganV1v9N6OCdduxEqA8LesWfG9CtRSpwKUcIo3R0T5jMYL/exec",
     "orderWebhookUrl": "https://script.google.com/macros/s/AKfycbxlfBa0eDSAt1Vu4a91EcGffsxHP0TaB0ESG6hCGQgRIBUsYIr6Uq-y9bcDn5_0fdA/exec",
+    "raspiApiUrl": "",
     "telegramChatId": "8516660009",
     "telegramAutoSync": true,
     "buyerEmailEnabled": true,
@@ -247,19 +260,7 @@
         "vi": "Đo kiểm trên bàn lab: Oscilloscope soi PWM/nhiễu nguồn, Logic Analyzer bắt gói UART/CAN",
         "en": "Lab Equipment: Oscilloscope (PWM/ripple), Logic Analyzer (CAN/UART decode)"
       }
-    ],
-    "teamProjectsEyebrow": {
-      "vi": "Hồ sơ Năng lực Thực tế (Portfolio Đội nhóm)",
-      "en": "Proven Engineering Portfolio"
-    },
-    "teamProjectsTitle": {
-      "vi": "Các Dự án Đội nhóm Đã Thực hiện & Vận hành Thực tế",
-      "en": "Featured Completed Team Projects"
-    },
-    "teamProjectsSubtitle": {
-      "vi": "Tổng hợp các đề tài Đồ án tốt nghiệp, NCKH, Dự án Sáng tạo KHKT (STKH) và Robot thi đấu đã lắp ráp, đo kiểm hoàn chỉnh.",
-      "en": "Selected graduation theses, R&D testbeds, STEM innovation prototypes, and competition robots built and commissioned."
-    }
+    ]
   },
   "products": [
     {
@@ -1409,21 +1410,8 @@
     },
     {
       "id": "shopee-52662348646",
-      "shopee": {
-        "itemId": "52662348646",
-        "url": "https://shopee.vn/ESP32-38-PIN-c%E1%BB%95ng-type-C-micro-usb-i.993303436.52662348646",
-        "soldCount": 3,
-        "rating": 5,
-        "reviewCount": 1,
-        "reviews": [
-          {
-            "date": "2026-06-29",
-            "stars": 5
-          }
-        ],
-        "importedOn": "2026-11-23"
-      },
       "code": "ESP32-DEV38",
+      "imageUrl": "./images/shopee/52662348646.jpg",
       "revision": "",
       "originType": "commercial",
       "category": "wireless",
@@ -1445,6 +1433,42 @@
       "minStockAlert": 3,
       "unit": "Cái",
       "showTechnicalGuide": false,
+      "name": {
+        "vi": "ESP32 DevKit 38 chân USB-C / Micro USB",
+        "en": "ESP32 DevKit 38-pin USB-C / Micro USB"
+      },
+      "subtitle": {
+        "vi": "",
+        "en": ""
+      },
+      "description": {
+        "vi": "ESP32 DevKit 38 chân USB-C / Micro USB",
+        "en": "ESP32 DevKit 38-pin USB-C / Micro USB"
+      },
+      "engineeringNotes": {
+        "vi": [],
+        "en": []
+      },
+      "techStack": [],
+      "specs": [],
+      "architectureDiagram": "",
+      "codeSnippetTitle": "",
+      "codeSnippet": "",
+      "visualType": "io-encoder",
+      "shopee": {
+        "itemId": "52662348646",
+        "url": "https://shopee.vn/ESP32-38-PIN-c%E1%BB%95ng-type-C-micro-usb-i.993303436.52662348646",
+        "soldCount": 3,
+        "rating": 5,
+        "reviewCount": 1,
+        "reviews": [
+          {
+            "date": "2026-06-29",
+            "stars": 5
+          }
+        ],
+        "importedOn": "2026-11-23"
+      },
       "variantGroupLabel": {
         "vi": "Chuẩn cổng USB",
         "en": "USB Port"
@@ -1472,39 +1496,10 @@
           "costPrice": 0,
           "stock": 3
         }
-      ],
-      "name": {
-        "vi": "ESP32 DevKit 38 chân USB-C / Micro USB",
-        "en": "ESP32 DevKit 38-pin USB-C / Micro USB"
-      },
-      "subtitle": {
-        "vi": "",
-        "en": ""
-      },
-      "description": {
-        "vi": "ESP32 DevKit 38 chân USB-C / Micro USB",
-        "en": "ESP32 DevKit 38-pin USB-C / Micro USB"
-      },
-      "imageUrl": "./images/shopee/52662348646.jpg",
-      "engineeringNotes": {
-        "vi": [],
-        "en": []
-      },
-      "techStack": [],
-      "specs": [],
-      "architectureDiagram": "",
-      "codeSnippetTitle": "",
-      "codeSnippet": "",
-      "visualType": "io-encoder"
+      ]
     },
     {
       "id": "shopee-45312689075",
-      "shopee": {
-        "itemId": "45312689075",
-        "url": "https://shopee.vn/M%E1%BA%A1ch-%C4%90i%E1%BB%81u-Khi%E1%BB%83n-%C4%90%E1%BB%99ng-C%C6%A1-Kh%C3%B4ng-Ch%E1%BB%95i-Than-dc6.5-50v-380w-bldc-i.993303436.45312689075",
-        "soldCount": 0,
-        "importedOn": "2026-11-23"
-      },
       "code": "BLDC-380W",
       "revision": "",
       "originType": "commercial",
@@ -1539,7 +1534,6 @@
         "vi": "Mạch điều khiển động cơ BLDC 6,5–50 V, 380 W",
         "en": "6.5–50 V, 380 W BLDC motor controller"
       },
-      "imageUrl": "./images/shopee/45312689075.jpg",
       "engineeringNotes": {
         "vi": [],
         "en": []
@@ -1549,16 +1543,17 @@
       "architectureDiagram": "",
       "codeSnippetTitle": "",
       "codeSnippet": "",
-      "visualType": "io-encoder"
-    },
-    {
-      "id": "shopee-48906410895",
+      "visualType": "io-encoder",
       "shopee": {
-        "itemId": "48906410895",
-        "url": "https://shopee.vn/La-B%C3%A0n-S%E1%BB%91-IMU-MPU6050-i.993303436.48906410895",
+        "itemId": "45312689075",
+        "url": "https://shopee.vn/M%E1%BA%A1ch-%C4%90i%E1%BB%81u-Khi%E1%BB%83n-%C4%90%E1%BB%99ng-C%C6%A1-Kh%C3%B4ng-Ch%E1%BB%95i-Than-dc6.5-50v-380w-bldc-i.993303436.45312689075",
         "soldCount": 0,
         "importedOn": "2026-11-23"
       },
+      "imageUrl": "./images/shopee/45312689075.jpg"
+    },
+    {
+      "id": "shopee-48906410895",
       "code": "LA-BAN-MPU6050",
       "revision": "",
       "originType": "commercial",
@@ -1593,7 +1588,6 @@
         "vi": "La bàn số IMU-MPU6050",
         "en": "MPU6050 IMU digital compass module"
       },
-      "imageUrl": "./images/shopee/48906410895.jpg",
       "engineeringNotes": {
         "vi": [],
         "en": []
@@ -1603,24 +1597,17 @@
       "architectureDiagram": "",
       "codeSnippetTitle": "",
       "codeSnippet": "",
-      "visualType": "io-encoder"
+      "visualType": "io-encoder",
+      "shopee": {
+        "itemId": "48906410895",
+        "url": "https://shopee.vn/La-B%C3%A0n-S%E1%BB%91-IMU-MPU6050-i.993303436.48906410895",
+        "soldCount": 0,
+        "importedOn": "2026-11-23"
+      },
+      "imageUrl": "./images/shopee/48906410895.jpg"
     },
     {
       "id": "shopee-55504066930",
-      "shopee": {
-        "itemId": "55504066930",
-        "url": "https://shopee.vn/ESP32-Devkit-30p-Ch%C3%A2n-Type-C-i.993303436.55504066930",
-        "soldCount": 18,
-        "rating": 5,
-        "reviewCount": 1,
-        "reviews": [
-          {
-            "date": "2026-03-18",
-            "stars": 5
-          }
-        ],
-        "importedOn": "2026-11-23"
-      },
       "code": "ESP32-DEV30",
       "revision": "",
       "originType": "commercial",
@@ -1655,7 +1642,6 @@
         "vi": "ESP32 DevKit 30 chân USB-C",
         "en": "ESP32 DevKit 30-pin USB-C"
       },
-      "imageUrl": "./images/shopee/55504066930.jpg",
       "engineeringNotes": {
         "vi": [],
         "en": []
@@ -1665,16 +1651,25 @@
       "architectureDiagram": "",
       "codeSnippetTitle": "",
       "codeSnippet": "",
-      "visualType": "io-encoder"
+      "visualType": "io-encoder",
+      "shopee": {
+        "itemId": "55504066930",
+        "url": "https://shopee.vn/ESP32-Devkit-30p-Ch%C3%A2n-Type-C-i.993303436.55504066930",
+        "soldCount": 18,
+        "rating": 5,
+        "reviewCount": 1,
+        "reviews": [
+          {
+            "date": "2026-03-18",
+            "stars": 5
+          }
+        ],
+        "importedOn": "2026-11-23"
+      },
+      "imageUrl": "./images/shopee/55504066930.jpg"
     },
     {
       "id": "shopee-45662524280",
-      "shopee": {
-        "itemId": "45662524280",
-        "url": "https://shopee.vn/Motor-gi%E1%BA%A3m-t%E1%BB%91c-12-48-vol-si%C3%AAu-kho%E1%BA%BB.-i.993303436.45662524280",
-        "soldCount": 1,
-        "importedOn": "2026-11-23"
-      },
       "code": "MOTOR-12-48V",
       "revision": "",
       "originType": "commercial",
@@ -1709,7 +1704,6 @@
         "vi": "Động cơ giảm tốc 12–48 V",
         "en": "12–48 V geared motor"
       },
-      "imageUrl": "./images/shopee/45662524280.jpg",
       "engineeringNotes": {
         "vi": [],
         "en": []
@@ -1719,16 +1713,17 @@
       "architectureDiagram": "",
       "codeSnippetTitle": "",
       "codeSnippet": "",
-      "visualType": "io-encoder"
+      "visualType": "io-encoder",
+      "shopee": {
+        "itemId": "45662524280",
+        "url": "https://shopee.vn/Motor-gi%E1%BA%A3m-t%E1%BB%91c-12-48-vol-si%C3%AAu-kho%E1%BA%BB.-i.993303436.45662524280",
+        "soldCount": 1,
+        "importedOn": "2026-11-23"
+      },
+      "imageUrl": "./images/shopee/45662524280.jpg"
     },
     {
       "id": "shopee-56506384375",
-      "shopee": {
-        "itemId": "56506384375",
-        "url": "https://shopee.vn/Bo-m%E1%BA%A1ch-ph%C3%A1t-tri%E1%BB%83n-esp32-c3-supper-mini-d%C3%B9ng-cho-Ai-Bot-Chat-IOT-thi%E1%BA%BFt-b%E1%BB%8B-nh%C3%BAng.-i.993303436.56506384375",
-        "soldCount": 32,
-        "importedOn": "2026-11-23"
-      },
       "code": "ESP32-C3-MINI",
       "revision": "",
       "originType": "commercial",
@@ -1763,7 +1758,6 @@
         "vi": "Bo phát triển ESP32-C3 Super Mini",
         "en": "ESP32-C3 Super Mini development board"
       },
-      "imageUrl": "./images/shopee/56506384375.jpg",
       "engineeringNotes": {
         "vi": [],
         "en": []
@@ -1773,24 +1767,17 @@
       "architectureDiagram": "",
       "codeSnippetTitle": "",
       "codeSnippet": "",
-      "visualType": "io-encoder"
+      "visualType": "io-encoder",
+      "shopee": {
+        "itemId": "56506384375",
+        "url": "https://shopee.vn/Bo-m%E1%BA%A1ch-ph%C3%A1t-tri%E1%BB%83n-esp32-c3-supper-mini-d%C3%B9ng-cho-Ai-Bot-Chat-IOT-thi%E1%BA%BFt-b%E1%BB%8B-nh%C3%BAng.-i.993303436.56506384375",
+        "soldCount": 32,
+        "importedOn": "2026-11-23"
+      },
+      "imageUrl": "./images/shopee/56506384375.jpg"
     },
     {
       "id": "shopee-54606384271",
-      "shopee": {
-        "itemId": "54606384271",
-        "url": "https://shopee.vn/Module-C%E1%BA%A3m-Bi%E1%BA%BFn-Gia-T%E1%BB%91c-G%C3%B3c-MPU6050-GY521-i.993303436.54606384271",
-        "soldCount": 10,
-        "rating": 5,
-        "reviewCount": 1,
-        "reviews": [
-          {
-            "date": "2026-06-10",
-            "stars": 5
-          }
-        ],
-        "importedOn": "2026-11-23"
-      },
       "code": "MPU6050-GY521",
       "revision": "",
       "originType": "commercial",
@@ -1825,7 +1812,6 @@
         "vi": "Module cảm biến gia tốc và con quay MPU6050 GY-521",
         "en": "MPU6050 GY-521 accelerometer and gyroscope module"
       },
-      "imageUrl": "./images/shopee/54606384271.jpg",
       "engineeringNotes": {
         "vi": [],
         "en": []
@@ -1835,18 +1821,25 @@
       "architectureDiagram": "",
       "codeSnippetTitle": "",
       "codeSnippet": "",
-      "visualType": "io-encoder"
+      "visualType": "io-encoder",
+      "shopee": {
+        "itemId": "54606384271",
+        "url": "https://shopee.vn/Module-C%E1%BA%A3m-Bi%E1%BA%BFn-Gia-T%E1%BB%91c-G%C3%B3c-MPU6050-GY521-i.993303436.54606384271",
+        "soldCount": 10,
+        "rating": 5,
+        "reviewCount": 1,
+        "reviews": [
+          {
+            "date": "2026-06-10",
+            "stars": 5
+          }
+        ],
+        "importedOn": "2026-11-23"
+      },
+      "imageUrl": "./images/shopee/54606384271.jpg"
     },
     {
       "id": "shopee-54112805819",
-      "shopee": {
-        "itemId": "54112805819",
-        "url": "https://shopee.vn/STM32F103C8T6-LQFP-48-ch%C3%ADnh-h%C3%A3ng-R%E1%BA%BB-V%C3%B4-%C4%90%E1%BB%8Bch--i.993303436.54112805819",
-        "soldCount": 123,
-        "rating": 4,
-        "reviewCount": 2,
-        "importedOn": "2026-11-23"
-      },
       "code": "STM32F103-LQFP48",
       "revision": "",
       "originType": "commercial",
@@ -1881,7 +1874,6 @@
         "vi": "Vi điều khiển STM32F103C8T6 LQFP-48",
         "en": "STM32F103C8T6 LQFP-48 microcontroller"
       },
-      "imageUrl": "./images/shopee/54112805819.jpg",
       "engineeringNotes": {
         "vi": [],
         "en": []
@@ -1891,16 +1883,19 @@
       "architectureDiagram": "",
       "codeSnippetTitle": "",
       "codeSnippet": "",
-      "visualType": "io-encoder"
+      "visualType": "io-encoder",
+      "shopee": {
+        "itemId": "54112805819",
+        "url": "https://shopee.vn/STM32F103C8T6-LQFP-48-ch%C3%ADnh-h%C3%A3ng-R%E1%BA%BB-V%C3%B4-%C4%90%E1%BB%8Bch--i.993303436.54112805819",
+        "soldCount": 123,
+        "rating": 4,
+        "reviewCount": 2,
+        "importedOn": "2026-11-23"
+      },
+      "imageUrl": "./images/shopee/54112805819.jpg"
     },
     {
       "id": "shopee-48657922930",
-      "shopee": {
-        "itemId": "48657922930",
-        "url": "https://shopee.vn/-R%E1%BA%BB-V%C3%B4-%C4%90%E1%BB%8Bch-Kit-STM32F103C8T6-chi%CC%81nh-ha%CC%83ng-Mini-STM32-ARM-i.993303436.48657922930",
-        "soldCount": 22,
-        "importedOn": "2026-11-23"
-      },
       "code": "KIT-STM32F103",
       "revision": "",
       "originType": "commercial",
@@ -1923,6 +1918,34 @@
       "minStockAlert": 3,
       "unit": "Cái",
       "showTechnicalGuide": false,
+      "name": {
+        "vi": "Kit Mini STM32 ARM STM32F103C8T6",
+        "en": "STM32F103C8T6 Mini ARM development kit"
+      },
+      "subtitle": {
+        "vi": "",
+        "en": ""
+      },
+      "description": {
+        "vi": "Kit Mini STM32 ARM STM32F103C8T6",
+        "en": "STM32F103C8T6 Mini ARM development kit"
+      },
+      "engineeringNotes": {
+        "vi": [],
+        "en": []
+      },
+      "techStack": [],
+      "specs": [],
+      "architectureDiagram": "",
+      "codeSnippetTitle": "",
+      "codeSnippet": "",
+      "visualType": "io-encoder",
+      "shopee": {
+        "itemId": "48657922930",
+        "url": "https://shopee.vn/-R%E1%BA%BB-V%C3%B4-%C4%90%E1%BB%8Bch-Kit-STM32F103C8T6-chi%CC%81nh-ha%CC%83ng-Mini-STM32-ARM-i.993303436.48657922930",
+        "soldCount": 22,
+        "importedOn": "2026-11-23"
+      },
       "variantGroupLabel": {
         "vi": "Chuẩn cổng USB",
         "en": "USB Port"
@@ -1951,38 +1974,10 @@
           "stock": 0
         }
       ],
-      "name": {
-        "vi": "Kit Mini STM32 ARM STM32F103C8T6",
-        "en": "STM32F103C8T6 Mini ARM development kit"
-      },
-      "subtitle": {
-        "vi": "",
-        "en": ""
-      },
-      "description": {
-        "vi": "Kit Mini STM32 ARM STM32F103C8T6",
-        "en": "STM32F103C8T6 Mini ARM development kit"
-      },
-      "imageUrl": "./images/shopee/48657922930.jpg",
-      "engineeringNotes": {
-        "vi": [],
-        "en": []
-      },
-      "techStack": [],
-      "specs": [],
-      "architectureDiagram": "",
-      "codeSnippetTitle": "",
-      "codeSnippet": "",
-      "visualType": "io-encoder"
+      "imageUrl": "./images/shopee/48657922930.jpg"
     },
     {
       "id": "shopee-45862697718",
-      "shopee": {
-        "itemId": "45862697718",
-        "url": "https://shopee.vn/Module-h%E1%BA%A1-%C3%A1p-3A-LM2596-%C4%91%E1%BA%A7u-ra-c%E1%BB%91-%C4%91%E1%BB%8Bnh-%E1%BB%95n-%C3%A1p-3V3-5V-12V-i.993303436.45862697718",
-        "soldCount": 0,
-        "importedOn": "2026-11-23"
-      },
       "code": "LM2596-3A",
       "revision": "",
       "originType": "commercial",
@@ -2005,6 +2000,34 @@
       "minStockAlert": 3,
       "unit": "Cái",
       "showTechnicalGuide": false,
+      "name": {
+        "vi": "Module hạ áp LM2596 3 A, đầu ra cố định 3,3 V / 5 V / 12 V",
+        "en": "LM2596 3 A buck module, fixed 3.3 V / 5 V / 12 V"
+      },
+      "subtitle": {
+        "vi": "",
+        "en": ""
+      },
+      "description": {
+        "vi": "Module hạ áp LM2596 3 A, đầu ra cố định 3,3 V / 5 V / 12 V",
+        "en": "LM2596 3 A buck module, fixed 3.3 V / 5 V / 12 V"
+      },
+      "engineeringNotes": {
+        "vi": [],
+        "en": []
+      },
+      "techStack": [],
+      "specs": [],
+      "architectureDiagram": "",
+      "codeSnippetTitle": "",
+      "codeSnippet": "",
+      "visualType": "io-encoder",
+      "shopee": {
+        "itemId": "45862697718",
+        "url": "https://shopee.vn/Module-h%E1%BA%A1-%C3%A1p-3A-LM2596-%C4%91%E1%BA%A7u-ra-c%E1%BB%91-%C4%91%E1%BB%8Bnh-%E1%BB%95n-%C3%A1p-3V3-5V-12V-i.993303436.45862697718",
+        "soldCount": 0,
+        "importedOn": "2026-11-23"
+      },
       "variantGroupLabel": {
         "vi": "Điện áp đầu ra",
         "en": "Output Voltage"
@@ -2044,38 +2067,10 @@
           "stock": 0
         }
       ],
-      "name": {
-        "vi": "Module hạ áp LM2596 3 A, đầu ra cố định 3,3 V / 5 V / 12 V",
-        "en": "LM2596 3 A buck module, fixed 3.3 V / 5 V / 12 V"
-      },
-      "subtitle": {
-        "vi": "",
-        "en": ""
-      },
-      "description": {
-        "vi": "Module hạ áp LM2596 3 A, đầu ra cố định 3,3 V / 5 V / 12 V",
-        "en": "LM2596 3 A buck module, fixed 3.3 V / 5 V / 12 V"
-      },
-      "imageUrl": "./images/shopee/45862697718.jpg",
-      "engineeringNotes": {
-        "vi": [],
-        "en": []
-      },
-      "techStack": [],
-      "specs": [],
-      "architectureDiagram": "",
-      "codeSnippetTitle": "",
-      "codeSnippet": "",
-      "visualType": "io-encoder"
+      "imageUrl": "./images/shopee/45862697718.jpg"
     },
     {
       "id": "shopee-41883706072",
-      "shopee": {
-        "itemId": "41883706072",
-        "url": "https://shopee.vn/-LKDTHM-HM007-STM32F103C8T6-ch%C3%ADnh-h%C3%A3ng-Chip-ARM-STM32-Cortex-M3-32-bit-i.993303436.41883706072",
-        "soldCount": 0,
-        "importedOn": "2026-11-23"
-      },
       "code": "STM32F103-HM007",
       "revision": "",
       "originType": "commercial",
@@ -2110,7 +2105,6 @@
         "vi": "Vi điều khiển STM32F103C8T6 Cortex-M3 (HM007)",
         "en": "STM32F103C8T6 Cortex-M3 microcontroller (HM007)"
       },
-      "imageUrl": "./images/shopee/41883706072.jpg",
       "engineeringNotes": {
         "vi": [],
         "en": []
@@ -2120,7 +2114,14 @@
       "architectureDiagram": "",
       "codeSnippetTitle": "",
       "codeSnippet": "",
-      "visualType": "io-encoder"
+      "visualType": "io-encoder",
+      "shopee": {
+        "itemId": "41883706072",
+        "url": "https://shopee.vn/-LKDTHM-HM007-STM32F103C8T6-ch%C3%ADnh-h%C3%A3ng-Chip-ARM-STM32-Cortex-M3-32-bit-i.993303436.41883706072",
+        "soldCount": 0,
+        "importedOn": "2026-11-23"
+      },
+      "imageUrl": "./images/shopee/41883706072.jpg"
     }
   ],
   "shopeeCatalogImported": true,
@@ -2270,55 +2271,6 @@
       }
     }
   ],
-  "print3dMaterials": [
-    {
-      "id": "pla",
-      "name": "PLA",
-      "pricePerGram": 800,
-      "baseFee": 0,
-      "note": "Đẹp, cứng, vỏ hộp & mô hình"
-    },
-    {
-      "id": "petg",
-      "name": "PETG",
-      "pricePerGram": 400,
-      "baseFee": 0,
-      "note": "Chịu lực & chịu nhiệt tốt"
-    },
-    {
-      "id": "abs",
-      "name": "ABS",
-      "pricePerGram": 1300,
-      "baseFee": 0,
-      "note": "Cơ khí chịu nhiệt cao"
-    },
-    {
-      "id": "tpu",
-      "name": "TPU",
-      "pricePerGram": 1600,
-      "baseFee": 0,
-      "note": "Đàn hồi, giảm chấn"
-    },
-    {
-      "id": "carbon-cf",
-      "name": "Cacbon CF",
-      "pricePerGram": 30000,
-      "baseFee": 0,
-      "note": "Sợi carbon kỹ thuật siêu cứng"
-    }
-  ],
-  "print3dSetup": {
-    "printerModel": "Creality Khổ Lớn 800×800 (0.4 nozzle)",
-    "nozzleMm": 0.4,
-    "layerHeightMm": 0.2,
-    "wallLoops": 3,
-    "topBottomLayers": 4,
-    "infillPercent": 20,
-    "supportEnabled": true,
-    "maxBuildX": 800,
-    "maxBuildY": 800,
-    "maxBuildZ": 800
-  },
   "teamProjects": [
     {
       "id": "prj-robocon-h743",
@@ -2505,5 +2457,54 @@
       ],
       "visualType": "bldc-driver"
     }
-  ]
+  ],
+  "print3dMaterials": [
+    {
+      "id": "pla",
+      "name": "PLA",
+      "pricePerGram": 800,
+      "baseFee": 0,
+      "note": "Đẹp, cứng, vỏ hộp & mô hình"
+    },
+    {
+      "id": "petg",
+      "name": "PETG",
+      "pricePerGram": 400,
+      "baseFee": 0,
+      "note": "Chịu lực & chịu nhiệt tốt"
+    },
+    {
+      "id": "abs",
+      "name": "ABS",
+      "pricePerGram": 1300,
+      "baseFee": 0,
+      "note": "Cơ khí chịu nhiệt cao"
+    },
+    {
+      "id": "tpu",
+      "name": "TPU",
+      "pricePerGram": 1600,
+      "baseFee": 0,
+      "note": "Đàn hồi, giảm chấn"
+    },
+    {
+      "id": "carbon-cf",
+      "name": "Cacbon CF",
+      "pricePerGram": 30000,
+      "baseFee": 0,
+      "note": "Sợi carbon kỹ thuật siêu cứng"
+    }
+  ],
+  "print3dSetup": {
+    "printerModel": "Creality Khổ Lớn 800×800 (0.4 nozzle)",
+    "nozzleMm": 0.4,
+    "layerHeightMm": 0.2,
+    "wallLoops": 3,
+    "topBottomLayers": 4,
+    "infillPercent": 20,
+    "supportEnabled": true,
+    "maxBuildX": 800,
+    "maxBuildY": 800,
+    "maxBuildZ": 800
+  }
 }
